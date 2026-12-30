@@ -1,5 +1,5 @@
 # 💫 About Me:
-'I am an entrepreneur'
+'I am an entrepreneur'.  "Building scalable e-commerce ventures and connecting customers with trending products worldwide. Passionate about digital marketing and brand growth."       
 
 
 ## 🌐 Socials:
